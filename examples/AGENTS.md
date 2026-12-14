@@ -1,7 +1,9 @@
 # 연구 작업 지침
 
-1. [공통 연구 원칙](https://github.com/sngmng6506/Oh-My-Research/blob/main/RESEARCH_PRINCIPLES.md)과 [원칙 목록](https://github.com/sngmng6506/Oh-My-Research)에서 작업에 해당하는 문서를 읽는다. 접근하지 못하면 명시한다.
-2. [연구 기록 체계](https://github.com/sngmng6506/Oh-My-Research/blob/main/RESEARCH_RECORDS.md)를 적용한다. 기존 현황·이력·근거를 먼저 읽고 재사용한다.
-3. 핵심 질문의 불확실성을 줄이는 작업을 수행하고, 의미 있는 결과가 생기면 근거·이력·현황을 갱신한다.
-4. 확인하지 않은 작업을 완료로 보고하지 않는다. 기여가 부족하면 방향을 재평가하고 그 근거를 기록한다.
-5. 구현과 Git 작업은 [Oh-My-System](https://github.com/sngmng6506/Oh-My-System)의 관련 원칙과 프로젝트 지침을 따른다.
+원칙: [Oh-My-Research](https://github.com/sngmng6506/Oh-My-Research) `<태그 또는 커밋 해시>`
+
+1. 매번 RESEARCH_PRINCIPLES.md와 AGENT_PRINCIPLES.md를, 작업에 해당하는 원칙 문서를 함께 읽는다. 읽지 못한 문서는 읽었다고 하지 않는다.
+2. 새 방법을 설계하기 전에 해당 분야의 표준 방법론·평가 프로토콜을 조사하고 따른다.
+3. RESEARCH_RECORDS.md 체계로 기록한다. 시작 전 현황과 근거를 먼저 읽는다.
+4. 평가 코드·테스트 데이터·성공 기준은 승인 없이 바꾸지 않는다. 막히면 멈추고 보고한다.
+5. 구현과 Git은 [Oh-My-System](https://github.com/sngmng6506/Oh-My-System)과 프로젝트 지침을 따른다.
